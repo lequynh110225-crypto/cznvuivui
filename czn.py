@@ -47,8 +47,8 @@ def main():
     # Cấu hình trang
     st.set_page_config(page_title="CZN Calculator", page_icon="🎮")
     
-    st.title("Chaos Zero Nightmare")
-    st.header("Save Data Calculator")
+    st.title("Save Data Calculator")
+    st.header("Version: Quỳnh búp bê")
     
     logic = ChaosLogic()
 
